@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+
+/*reset básico*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+}
+
+/*fundo da página e alinhamento da calculadora no meio*/
+body{
+    background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 100%, rgba(237, 221, 83, 1) 100%);
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+/*cor de fundo da calculadora*/
+.calculadora{
+    background-color: rgba(91, 216, 238, 0.575);
+    padding: 25px;
+    border-radius: 20px; /*arredonda borda*/
+    width: 320px; /*tamanho*/
+    box-shadow: -16px -12px 7px 5px rgba(0,0,0,0.52); /*adiciona sombra em volta da calculadora*/
+    display: flex;
+    flex-direction: column; /*mudar direção da linha (dos eixos), de row para column*/
+    gap: 20px; /*espaçamento entre os itens*/
+}
+
+#tela{
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f0f4f8;
+    color: #333;
+    text-align: right;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5); /*sombra da caixa*/
+}
+
+/*mexeu no espaçamento dos botões*/
+.botoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /*espaçamento entre os itens*/
+}
+
+.linha-botoes{
+    display: flex;
+    gap: 15px;
+}
+
+/*aumentou o tamanho das teclas da calculadora*/
+button{
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: #6b6f74;
+    color: rgb(33, 255, 255);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer; /*quando passar o mouse em cima das teclas ele fica "clicavel"*/
+    transition: all 0.2s ease;
+    flex: 1; /*para fazer se adaptar ao tamanho do tamanho da calculadora*/
+}
+
+/*hover funciona quando passa o mouse em cima*/
+button:hover{
+    background-color: #505357; /*para quando passar o mouse em cima mudar de cor em cada tecla*/
+    transform: translateY(-2px); /*ao passar o mouse em cima de cada tecla, faz uma animação na calculadora, ao tirar o traço "-" muda a direção que a animação vai*/
+}
+
+/*quando o botão estiver ativado ele vai transformar o tamanho do botão nesse número, abaixo de 1 ele diminui ao clicar, acima disso ele aumenta ao clicar*/
+button:active{
+    transform: scale(0.97); 
+}
+
+/*mudar cor de fundo*/
+.operador{
+    background-color: rgb(247, 116, 10);
+}
+
+/*mudar de cor quando passar o mouse em cima*/
+.operador:hover{
+    background-color: rgb(196, 92, 7);
+}
+
+/*mudar cor de fundo*/
+.botao-limpar{
+    background-color: #333333;
+}
+
+/*mudar de cor quando passar o mouse em cima*/
+.botao-limpar:hover{
+    background-color: #1a1919;
+}
+
+/*aumentar tamanho da caixa do número "0"*/
+.botao-zero{
+    flex: 2;
+}
